@@ -16,12 +16,12 @@ A Claude Code skill that reviews documents for quality issues. Runs 7 parallel c
 
 ```bash
 # Per-project
-mkdir -p .claude/commands
-cp .claude/commands/reviewdoc.md /path/to/your/project/.claude/commands/reviewdoc.md
+mkdir -p .claude/skills/reviewdoc
+cp .claude/skills/reviewdoc/SKILL.md /path/to/your/project/.claude/skills/reviewdoc/SKILL.md
 
 # Or globally
-mkdir -p ~/.claude/commands
-cp .claude/commands/reviewdoc.md ~/.claude/commands/reviewdoc.md
+mkdir -p ~/.claude/skills/reviewdoc
+cp .claude/skills/reviewdoc/SKILL.md ~/.claude/skills/reviewdoc/SKILL.md
 ```
 
 Then in Claude Code:
