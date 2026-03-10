@@ -2,7 +2,6 @@
 name: reviewdoc
 description: Reviews a document for quality issues including wordiness, information overload, correctness, em-dashes, stale references, structure, and hedge words. Use when the user asks to review, audit, or check a document for quality.
 argument-hint: "[filepath]"
-disable-model-invocation: true
 ---
 
 Review a document for quality issues. The file to review is: $ARGUMENTS
